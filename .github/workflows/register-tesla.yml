@@ -18,4 +18,4 @@ jobs:
           curl -s -X POST https://fleet-api.prd.eu.vn.cloud.tesla.com/api/1/partner_accounts \
             -H "Authorization: Bearer $TOKEN" \
             -H "Content-Type: application/json" \
-            -d '{"domain":"taledv.github.io"}'
+            -d '{"domain":"taledv-drives.duckdns.org"}'
